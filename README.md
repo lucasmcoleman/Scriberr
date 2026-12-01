@@ -22,6 +22,15 @@ Scriberr is an open-source, and completely offline audio transcription applicati
   <img src="screenshots/hero.png" alt="Scriberr Desktop App" width="800" />
 </div>
 
+## Fork changes (lucasmcoleman)
+
+This fork adds **AMD ROCm support on gfx1151** on top of upstream:
+- GPU transcription via HF Transformers Whisper on ROCm, plus NVIDIA NeMo Parakeet-TDT (ASR) and Sortformer (diarization) on AMD GPU
+- Memory-bounded paths for long audio (chunked Parakeet, streamed Sortformer)
+- CPU speaker diarization (pyannote) with honest engine dropdowns
+
+See commits ahead of upstream for details; hardware context: RX-class AMD GPU where CUDA builds don't apply.
+
 ## Update on project status
 Hi everyone,
 It’s been a while since the last update, so I wanted to share what’s been going on with Scriberr.
